@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Amaan Masood
 
-<!--
-**amaanm12/amaanm12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer engineering student at the **University of Florida**, graduating in May 2028. I'm interested in embedded systems and software, and I like building things that run on real hardware.
 
-Here are some ideas to get you started:
+**Looking for:** embedded and software engineering internships
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/amaan--masood/) · [amaanm1226@gmail.com](mailto:amaanm1226@gmail.com)
+
+## Skills
+
+- **Languages:** C, C++, Python, JavaScript
+- **Embedded and robotics:** ESP32, PlatformIO, ROS 2
+- **Machine learning:** scikit-learn, pandas, NumPy
+- **Parallel computing (coursework):** MPI, NCCL, NVSHMEM
