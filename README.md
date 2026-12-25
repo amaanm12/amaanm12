@@ -11,4 +11,4 @@ I'm a computer engineering student at the **University of Florida**, graduating 
 - **Languages:** C, C++, Python, JavaScript
 - **Embedded and robotics:** ESP32, PlatformIO, ROS 2
 - **Machine learning:** scikit-learn, pandas, NumPy
-- **Parallel computing (coursework):** MPI, NCCL, NVSHMEM
+- **Parallel computing:** MPI, NCCL, NVSHMEM
